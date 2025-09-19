@@ -1,0 +1,7 @@
+git init
+git add .
+git commit -m "Initial commit: NXS-MEDIA app"
+
+git remote add origin https://github.com/seu-usuario/nxs-media.git
+git branch -M main
+git push -u origin main
